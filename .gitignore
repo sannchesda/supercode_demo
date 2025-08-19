@@ -1,0 +1,68 @@
+# Flutter/Dart/Pub related
+.dart_tool/
+.packages
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.melos_tool/
+.idea/
+.vscode/
+*.iml
+
+# iOS
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/ServiceDefinitions.json
+ios/Pods/
+ios/Runner.xcworkspace/
+ios/Runner.xcodeproj/project.xcworkspace/
+ios/Runner.xcodeproj/xcuserdata/
+ios/.symlinks/
+ios/Flutter/App.framework
+ios/Flutter/engine/
+ios/Flutter/ephemeral/
+
+# Android
+android/.gradle/
+android/app/build/
+android/.idea/
+android/local.properties
+android/.cxx/
+android/gradle.properties
+
+# Web
+web/.dart_tool/
+web/build/
+
+# macOS
+macos/Flutter/ephemeral/
+macos/Flutter/Flutter.framework
+macos/Flutter/App.framework
+macos/Pods/
+macos/build/
+macos/.symlinks/
+macos/Flutter/GeneratedPluginRegistrant.swift
+
+# Windows
+windows/Flutter/ephemeral/
+windows/build/
+windows/.symlinks/
+
+# Linux
+linux/Flutter/ephemeral/
+linux/build/
+linux/.symlinks/
+
+# Other
+*.log
+*.lock
+*.tmp
+*.swp
+*.DS_Store
+*.class
+
+# Coverage
+coverage/
+
+.fvm/

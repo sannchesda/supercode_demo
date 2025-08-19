@@ -1,0 +1,35 @@
+name: supercode_demo
+description: "An assignment for Supercode to demonstrate Flutter development skills."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  get: ^4.7.2
+  extended_image: ^10.0.1
+  gap: ^3.0.1
+  permission_handler: ^12.0.1
+  path_provider: ^2.1.5
+  get_storage: ^2.1.1
+  image_picker: ^1.0.4
+  camera: ^0.10.5+5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+
+  uses-material-design: true
+  assets:
+    - assets/images/
